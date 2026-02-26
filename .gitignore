@@ -1,0 +1,12 @@
+### Kiro ###
+.kiro/
+.kiro/**
+
+### Python Project ###
+.venv/
+.venv/**
+.env
+
+### VSCode ###
+.vscode/
+.vscode/**
